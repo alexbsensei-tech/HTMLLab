@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float Options Example</title>
+    <style>
+        .container {
+            border: 1px solid #000;
+            padding: 10px;
+        }
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: #f0f0f0;
+            border: 1px solid #000;
+            margin: 10px;
+        }
+        .left { float: left; }
+        .right { float: right; }
+        .none { float: none; }
+        .inline-start { float: inline-start; }
+        .inline-end { float: inline-end; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box left">Left</div>
+        <div class="box right">Right</div>
+        <div class="box none">None</div>
+        <div class="box inline-start">Inline Start</div>
+        <div class="box inline-end">Inline End</div>
+        <p>Other content that wraps around the floated elements.</p>
+    </div>
+</body>

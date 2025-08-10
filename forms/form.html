@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hello, world!</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="" />
+  <link rel="icon" href="favicon.png">
+</head>
+<body>
+  <h1>Hello, world!</h1>
+	<form action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSehOH0bgVbcTWuN8bmeLlrbZlTTggh9KMHDmr7DsyFaZv_mpg/formResponse" method="POST">
+	
+		<div class="form-element">
+			<span>Email address</span>
+			<input type="email" name="emailAddress" id="email" placeholder="Email">
+		</div>
+		
+		<div class="form-element">
+			<span>Name</span>
+			<input type="text" name="entry.30316246" id="name" placeholder="Name">
+		</div>
+		
+		<div class="form-element">
+			<span>Your message</span>
+			<textarea name="entry.313773190" id="mesage" cols="30" rows="10"></textarea>
+		</div>
+		
+		<button type="submit">Send</button>
+		
+		<p>This is to catch by a DOM parcer</p>
+		<p>This is to catch by a DOM parcer</p>
+		<p>This is to catch by a DOM parcer</p>
+  
+</body>
+</html>
+<script>
+const paragraphs = document.querySelectorAll("p");
+// paragraphs[0] is the first <p> element
+// paragraphs[1] is the second <p> element, etc.
+alert(paragraphs[0].nodeName);
+alert(paragraphs[1].nodeName);
+</script>

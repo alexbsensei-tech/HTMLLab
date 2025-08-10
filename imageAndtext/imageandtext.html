@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image with Wrapped Text</title>
+    <style>
+        .container {
+            width: 60%;
+            margin: auto;
+            /*overflow: hidden;*/
+        }
+        .image {
+            float: left;
+            margin-right: 20px;
+        }
+        .content {
+            overflow: hidden;
+        }
+        .container figcaption {
+           
+        }
+        .container figure {
+            display: flex;
+            flex-direction: column; /* Stacks image and caption vertically */
+            align-items: left; /* Centers caption under the image */
+            float:left;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <figure>
+            <img src="img/secretarybird.webp" alt="Sample Image" class="image" width="200">
+            <figcaption>Secretarybird</figcaption>
+        </figure>
+        <div class="content">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam vehicula imperdiet ligula, sit amet ultricies nunc luctus id. Maecenas sed ultricies eros. Pellentesque elementum placerat odio id tempor. Curabitur et metus sollicitudin, tempus nulla sit amet, volutpat urna. Donec accumsan felis non ipsum malesuada, a sollicitudin mauris placerat. Integer commodo, dui ac mollis varius, urna quam fringilla velit, nec sollicitudin neque risus a dolor.</p>
+            <p>Vivamus id sapien ut orci maximus ullamcorper. Sed fringilla lacus urna, sed sollicitudin lorem aliquet ut. Nullam facilisis nunc quis velit faucibus efficitur. Fusce at ultricies metus. Phasellus sed dapibus leo, a fringilla odio. Aenean at eros dui. Mauris non libero sed justo vulputate scelerisque a ac magna.</p>
+        </div>
+    </div>
+</body>
